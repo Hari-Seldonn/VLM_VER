@@ -54,6 +54,3 @@ bash scripts/merge_lora.sh outputs/sft outputs/merged
 
 `data/`、`outputs/`、模型目录以及常见权重和压缩文件已加入 [`.gitignore`](.gitignore)，便于只把训练框架提交到 GitHub。
 
-## 来源与许可
-
-训练代码源自 Gao 等人的 EEmo-Logic Stage 1，并沿用其上游 Qwen2-VL-Finetune。独立版调整了训练入口、模型配置识别、检查点及适配器合并。代码沿用上游的 [Apache-2.0 许可证](LICENSE)。基础模型和训练数据的使用条件以对应发布方为准。[EEmo-Logic 论文](https://proceedings.mlr.press/v306/gao26l.html) · [Qwen2-VL-Finetune](https://github.com/2U1/Qwen2-VL-Finetune)

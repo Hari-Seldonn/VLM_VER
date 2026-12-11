@@ -1,0 +1,18 @@
+[
+  {
+    "image": "scene_a.jpg",
+    "conversations": [
+      {"from": "human", "value": "<image>\nWhich emotion does this image most strongly evoke?"},
+      {"from": "gpt", "value": "Joy."},
+      {"from": "human", "value": "Is its emotional valence positive or negative?"},
+      {"from": "gpt", "value": "Positive."}
+    ]
+  },
+  {
+    "image": ["scene_a.jpg", "scene_b.jpg"],
+    "conversations": [
+      {"from": "human", "value": "Image 1: <image>\nImage 2: <image>\nWhich image evokes a more positive emotion?"},
+      {"from": "gpt", "value": "Image 1."}
+    ]
+  }
+]
